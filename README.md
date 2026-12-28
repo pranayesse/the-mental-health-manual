@@ -35,7 +35,7 @@ The manual has no sign-in, advertising or backend database. Guide searches and s
 
 - The dedicated GA4 web stream uses measurement ID `G-G87ZY927VS`. This public identifier is not a credential.
 - Readers can allow or decline analytics. The footer control reopens that choice. The site remembers analytics and sound preferences in local storage.
-- After opt-in, `privacy.js` loads a dedicated frame with no referrer. `measure.html` sends a manual page view labelled **Home** or **Reading**. The frame uses a generic location and receives no search text, guide name, answers or scores.
+- After opt-in, `privacy.js` loads a dedicated frame with no referrer. `measure.html` sends a page view on tag configuration labelled **Home** or **Reading**. The frame uses a generic location and receives no search text, guide name, answers or scores.
 - Self-checks, the help directory, self-harm, abuse, trauma, psychosis and alcohol pages are excluded. Enhanced measurement is disabled on the stream. Keep it disabled.
 - Counts reflect consenting visits on eligible pages. They cannot measure interest in individual conditions. For testing, compare GA4 Realtime with browser requests after opting in. Check again after declining.
 

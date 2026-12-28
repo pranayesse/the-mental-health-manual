@@ -21,7 +21,7 @@
    frame.hidden=true;
    frame.title='Optional visit count';
    frame.referrerPolicy='no-referrer';
-   frame.src='measure.html#'+group;
+   frame.src='measure.html?v=2#'+group;
    document.body.append(frame);
   }
  }
