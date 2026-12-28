@@ -34,26 +34,66 @@ for(const form of document.forms){
  addEventListener('pagehide',()=>form.reset());
 }
 const button=byId('sound');
-let ctx;
-if(window.AudioContext || window.webkitAudioContext)button.hidden=false;
-button.onclick=async()=>{
- if(ctx){ctx.close();ctx=null}
- else {
-  ctx=new (window.AudioContext||window.webkitAudioContext)();
-  const master=ctx.createGain();
-  master.gain.value=0;master.gain.linearRampToValueAtTime(.035,ctx.currentTime+2);master.connect(ctx.destination);
-  [146.83,220,293.66,369.99,440,554.37].forEach((f,i)=>{
-   const o=ctx.createOscillator(),g=ctx.createGain(),l=ctx.createOscillator(),depth=ctx.createGain();
-   o.frequency.value=f;l.frequency.value=.022+i*.009;
-   depth.gain.value=g.gain.value=.55/(1+i*.35);
-   l.connect(depth).connect(g.gain);o.connect(g).connect(master);l.start();o.start();
-  });
-  ctx.resume();
+const AudioEngine=window.AudioContext||window.webkitAudioContext;
+if(AudioEngine){
+ const key='mental-health-manual:muted';
+ let ctx, muted=false;
+ button.hidden=false;
+ function updateSound(){
+  const playing=ctx?.state==='running';
+  button.setAttribute('aria-pressed',String(!!playing));
+  const label=playing?'Sound on':muted?'Sound off':'Start sound';
+  button.querySelector('span').textContent=label;
+  button.title=playing?'Mute ambient sound':'Play ambient sound';
+  button.setAttribute('aria-label',button.title);
  }
- button.setAttribute('aria-pressed',!!ctx);
- button.querySelector('span').textContent=ctx?'Sound on':'Sound off';
-};
-addEventListener('pagehide',()=>{if(ctx)button.click()});
+ function stopSound(){
+  const old=ctx;
+  ctx=null;
+  if(old)old.close().catch(()=>{});
+  updateSound();
+ }
+ function playSound(){
+  if(muted||document.hidden||ctx?.state==='running')return;
+  try{
+   if(!ctx){
+    ctx=new AudioEngine();
+    ctx.onstatechange=updateSound;
+    const master=ctx.createGain();
+    master.gain.value=0;master.gain.linearRampToValueAtTime(.035,ctx.currentTime+2);master.connect(ctx.destination);
+    [146.83,220,293.66,369.99,440,554.37].forEach((f,i)=>{
+     const o=ctx.createOscillator(),g=ctx.createGain(),l=ctx.createOscillator(),depth=ctx.createGain();
+     o.frequency.value=f;l.frequency.value=.022+i*.009;
+     depth.gain.value=g.gain.value=.55/(1+i*.35);
+     l.connect(depth).connect(g.gain);o.connect(g).connect(master);l.start();o.start();
+    });
+   }
+   ctx.resume().then(updateSound,updateSound);
+   updateSound();
+  }catch{stopSound()}
+ }
+ function restoreSound(){
+  try{muted=localStorage.getItem(key)==='yes'}catch{}
+  if(muted||document.hidden)stopSound();
+  else playSound();
+ }
+ button.onclick=()=>{
+  muted=ctx?.state==='running';
+  try{localStorage.setItem(key,muted?'yes':'no')}catch{}
+  if(muted)stopSound();
+  else playSound();
+ };
+ function unlock(event){
+  if(!button.contains(event.target))playSound();
+ }
+ for(const type of ['click','keydown','touchend','pointerup']){
+  document.addEventListener(type,unlock,{passive:true,capture:true});
+ }
+ addEventListener('pagehide',stopSound);
+ addEventListener('pageshow',restoreSound);
+ document.addEventListener('visibilitychange',restoreSound);
+ restoreSound();
+}
 const person=document.querySelector('.person');
 if(person){
  const panels=[...document.querySelectorAll('.maptext details')];
