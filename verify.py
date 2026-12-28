@@ -22,7 +22,7 @@ base = 'https://pranayesse.github.io/the-mental-health-manual/'
 pages = {p.name: Page(p) for p in Path('.').glob('*.html') if p.name != 'measure.html'}
 locations = [el.text for el in ElementTree.parse('sitemap.xml').findall('.//{*}loc')]
 assert len(locations) == len(set(locations)) == len(pages)
-protected = {'checks','help','abuse','self-harm','trauma','alcohol','psychosis','eating-disorders','postnatal-depression','exam-stress','body-dysmorphia','nicotine-withdrawal','dementia'}
+protected = {'resources','checks','help','abuse','self-harm','trauma','alcohol','psychosis','eating-disorders','postnatal-depression','exam-stress','body-dysmorphia','nicotine-withdrawal','dementia'}
 titles, descriptions = set(), set()
 for file, page in pages.items():
     url = base if file == 'index.html' else base + file

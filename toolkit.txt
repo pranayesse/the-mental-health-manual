@@ -1,0 +1,56 @@
+<div class="toolkit">
+<section class="kit-head"><div><label><i></i> Resources · Free to use</label><h1>A little help<br>for <em>right now.</em></h1>
+<p>Take a quiet minute, find the words to ask for help, or get ready for an appointment.</p></div>
+<img src="egret.webp" alt="A white egret resting among mangrove roots" width="304" height="304"></section>
+<div class="kit-links"><a href="#breathing">01 &nbsp; Breathe</a><a href="#grounding">02 &nbsp; Ground yourself</a><a href="#message">03 &nbsp; Ask for help</a><a href="#visit">04 &nbsp; Plan a visit</a><a href="#library">05 &nbsp; Read &amp; listen</a></div>
+<small>These tools run on your device without analytics. For immediate support, <a href="help.html">find help in India</a>.</small>
+<section class="kit-pair">
+<div id="breathing" class="tool">
+<label>01 / One minute</label><h2>Follow the light</h2>
+<p>Settle somewhere safe. Breathe in gently as the sun grows, then let your breath out as it shrinks. Keep your own pace. Stop if you feel uncomfortable.</p>
+<div class="sky"><div id="sun"></div><strong id="cue" aria-live="polite">Ready?</strong><span id="clock">1:00</span></div>
+<div class="actions"><button class="pill" id="breathe">Start breathing</button><button id="stop" hidden>Reset</button></div>
+<small><a href="https://www.nhs.uk/mental-health/self-help/guides-tools-and-activities/breathing-exercises-for-stress/">NHS breathing guidance ↗︎</a></small>
+</div>
+<div id="grounding" class="tool">
+<label>02 / At your own pace</label><h2>Five senses</h2>
+<p>Take a look around. Tap a dot for each thing you notice. Skip any sense that’s unavailable or uncomfortable. There’s no timer.</p>
+<div class="sense-stage"><div aria-live="polite"><span id="step"></span><h3 id="sense"></h3><p id="hint"></p></div><div id="dots"></div></div>
+<div class="actions"><button class="pill" id="nextSense">Next sense</button><button id="restart">Restart</button></div>
+<small><a href="https://www.sfh-tr.nhs.uk/media/db3dzflt/clinical-psycology-grounding-exercises.pdf#page=2">NHS grounding exercises (PDF) ↗︎</a></small>
+<noscript>Notice five things in sight, four physical sensations, three sounds, two scents and one familiar taste.</noscript>
+</div></section>
+<section id="message" class="tool letter">
+<div><label>03 / Conversation starter</label><h2>Words to borrow</h2>
+<p>Pick a person and a request. Change anything you like after copying. Nothing is sent automatically.</p>
+<label for="personTo">I’m writing to</label>
+<select id="personTo"><option>A friend</option><option>A parent</option><option>My partner</option><option>A colleague</option></select>
+<label for="askFor">What would help</label>
+<select id="askFor"><option>Someone to listen</option><option>Company at a clinic</option><option>A little space</option><option>A check-in tomorrow</option></select></div>
+<div class="paper"><blockquote id="draft" aria-live="polite">I’ve been having a rough few days. Could you listen for a bit? I don’t need advice just yet.</blockquote><button class="pill" id="copyDraft">Copy message</button><small id="copied" role="status">Copying puts the text on your device’s clipboard.</small></div>
+</section>
+<section id="visit" class="tool"><label>04 / First appointment</label><h2>What should I bring up?</h2>
+<p>Tick each point as you prepare. You can print this page to take the checklist with you. Keep personal notes on your own paper.</p>
+<div id="prepare">
+<label><input type="checkbox">One change I’ve noticed and roughly when it started</label>
+<label><input type="checkbox">An example from sleep, work, study or home life</label>
+<label><input type="checkbox">Physical symptoms, medicines, supplements and previous reports</label>
+<label><input type="checkbox">Questions about treatment options and possible side effects</label>
+<label><input type="checkbox">My preferred language, privacy needs and budget in rupees</label>
+<label><input type="checkbox">Who to contact next and when to follow up</label>
+</div>
+<div class="actions"><button class="pill" id="printVisit">Print checklist</button><button id="clearVisit">Clear ticks</button><span id="progressVisit" role="status"></span></div>
+<small><a href="https://www.nimh.nih.gov/health/publications/tips-for-talking-with-your-health-care-provider">NIMH appointment tips ↗︎</a> · <a href="help.html#care">Find affordable care in India →</a></small>
+</section>
+<section id="library"><label>05 / The bookshelf</label><h2>Read, listen or practise</h2>
+<p>These free resources open on the publisher’s site. Some include large downloads.</p>
+<div class="books">
+<a href="https://www.unicef.org/india/reports/self-esteem-and-life-skills-comic-books"><img src="22.webp" loading="lazy" alt=""><div><label>Hindi · Comics</label><h3>Self-esteem in stories ↗︎</h3><p>Six UNICEF India comics for teenagers, parents and teachers. Choose one PDF at a time to save data.</p></div></a>
+<a href="https://www.nhs.uk/mental-health/self-help/guides-tools-and-activities/mental-wellbeing-audio-guides/"><img src="25.webp" loading="lazy" alt=""><div><label>English · Audio</label><h3>Listen on a difficult day ↗︎</h3><p>Pick an NHS audio guide on low mood, anxiety or relaxation. Headphones can help if you share a room.</p></div></a>
+<a href="https://www.who.int/publications/i/item/9789240003927"><img src="7.webp" loading="lazy" alt=""><div><label>Illustrated guide · Audio</label><h3>Doing What Matters ↗︎</h3><p>Try one of the World Health Organization’s short exercises for handling stress in everyday life.</p></div></a>
+<a href="https://www.cci.health.wa.gov.au/Resources/Looking-After-Yourself/Worry-and-Rumination"><img src="0.webp" loading="lazy" alt=""><div><label>English · Workbook</label><h3>When worry goes in circles ↗︎</h3><p>Explore worry and rumination with worksheets from the Centre for Clinical Interventions.</p></div></a>
+<a href="https://cci.health.wa.gov.au/Resources/Looking-After-Yourself/Self-Compassion"><img src="27.webp" loading="lazy" alt=""><div><label>English · Workbook</label><h3>A kinder inner voice ↗︎</h3><p>Work through practical exercises on self-criticism and compassion from the Centre for Clinical Interventions.</p></div></a>
+<a href="https://ntf.education.gov.in/student-support-resources/"><img src="5.webp" loading="lazy" alt=""><div><label>India · Student support</label><h3>Help during exam season ↗︎</h3><p>Find student helplines and hours in the National Task Force’s support directory.</p></div></a>
+</div></section>
+</div>
+<script defer src="tools.js"></script>

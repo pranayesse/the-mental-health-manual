@@ -23,6 +23,10 @@ The 30 guides cover anxiety, depression, panic attacks, grief, anger, ADHD, auti
 
 The second set of guides covers insomnia, social anxiety, workplace burnout, loneliness, eating disorders, postnatal depression, exam stress, body dysmorphia, self-esteem, stress, agoraphobia, self-compassion, nicotine withdrawal, dementia and specific phobias.
 
+## Free resources
+
+[Open Resources](https://pranayesse.github.io/the-mental-health-manual/resources.html) to follow a one-minute breathing exercise, work through five senses, draft a message, print a first-visit checklist or find free comics, recordings and workbooks. The page is excluded from Analytics. Copying a message places it on the device clipboard. The site sends nothing on the reader’s behalf.
+
 ## Support directory
 
 [Get Help](https://pranayesse.github.io/the-mental-health-manual/help.html) groups Indian resources by need. It includes telephone and WhatsApp counselling, services for students and older people, tobacco and substance use helplines, government teleconsultations, outpatient care, safety services and questions to ask before visiting a clinic. Check coverage, hours and fees directly with the provider. A separate urgent support page is accessible from every footer.
@@ -68,6 +72,7 @@ Open [localhost:8000](http://localhost:8000/). The measurement frame only loads 
 | `build.py` | HTML templates, guide rendering, SEO metadata and sitemap |
 | `guides.txt`, `sources.txt` | Guide records and reference URLs |
 | `sections.txt`, `map.txt` | Homepage reading sections and anxiety body map |
+| `toolkit.txt`, `tools.js` | Resource page, tools and reading list |
 | `resources.txt` | Support directory and provider links |
 | `app.js`, `style.css` | Search, scoring, sound, navigation and layout |
 | `privacy.js`, `measure.html` | Consent and optional analytics |
