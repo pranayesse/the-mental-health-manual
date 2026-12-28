@@ -1,0 +1,25 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="robots" content="noindex,nofollow"><meta name="referrer" content="no-referrer">
+<title>Visit count</title></head><body><script>
+(()=>{
+ if(window===parent||location.origin!=='https://pranayesse.github.io')return;
+ const id='G-G87ZY927VS',group=location.hash.slice(1);
+ if(!/^G-[A-Z0-9]+$/.test(id)||!['home','reading'].includes(group))return;
+ if(localStorage.getItem('mental-health-manual:analytics-v1')!=='yes')return;
+ const site='https://pranayesse.github.io/the-mental-health-manual/';
+ window.dataLayer=[];
+ function gtag(){dataLayer.push(arguments)}
+ gtag('consent','default',{analytics_storage:'granted',ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'});
+ gtag('js',new Date());
+ gtag('config',id,{
+  send_page_view:false,allow_google_signals:false,allow_ad_personalization_signals:false,
+  cookie_prefix:'mhmanual',cookie_path:'/the-mental-health-manual/',cookie_domain:'none',
+  page_title:group==='home'?'Home':'Reading',page_location:site+(group==='home'?'':'reading'),page_referrer:''
+ });
+ gtag('event','page_view',{send_to:id});
+ const tag=document.createElement('script');
+ tag.async=true;
+ tag.src='https://www.googletagmanager.com/gtag/js?id='+id;
+ document.head.append(tag);
+})();
+</script></body></html>

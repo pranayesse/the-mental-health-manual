@@ -122,3 +122,14 @@ for(const box of document.querySelectorAll('.steps')){
   flow.append(b);
  }
 }
+
+// Reveal an expandable section when a reader follows a deep link.
+function openLinkedSection(){
+ const section=document.getElementById(location.hash.slice(1));
+ if(section?.tagName==='DETAILS'){
+  section.open=true;
+  section.scrollIntoView();
+ }
+}
+addEventListener('hashchange',openLinkedSection);
+openLinkedSection();

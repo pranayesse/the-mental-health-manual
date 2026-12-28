@@ -115,3 +115,20 @@ article h2{font-size:32px}h1{font-size:44px}
 .flow button{flex:1;font:15px/1.3 Arial;padding:12px 4px;background:var(--paper);border:1px solid var(--muted);border-radius:50%;min-height:86px}
 .flow button[aria-expanded=true]{background:var(--ink);color:white}
 @media(max-width:580px){.map{flex-direction:column}.person{width:180px}.maptext{width:100%}.flow{gap:9px}.flow button{font-size:13px;border-radius:14px;overflow-wrap:anywhere}.steps{padding:16px}}
+.paths{margin:54px auto}
+.paths h2{margin:12px 0 30px;font-size:clamp(32px,3.4vw,50px)}
+.paths-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(265px,100%),1fr));gap:30px}
+.paths-grid>div{border-top:1px solid var(--line);padding-top:22px;display:flex;flex-direction:column}
+.paths-grid h3{font-size:30px}
+.paths-grid p{font:20px/1.55 Georgia,serif;color:var(--muted)}
+.paths-grid a{margin-top:auto}
+.jumps{font:15px/2 Arial,sans-serif;display:flex;flex-wrap:wrap;gap:0 20px;border-bottom:1px solid var(--line);padding-bottom:16px;margin-bottom:26px}
+#privacy,#manage{margin-bottom:24px;font-size:15px}
+#privacy{padding:18px;background:#e6ede1;border-radius:6px}
+#privacy p{margin:0 0 8px}
+#privacy button{border:1px solid;border-radius:24px;padding:8px 19px}
+#manage{text-decoration:underline;text-underline-offset:4px}
+#privacy{display:flex;align-items:center;gap:10px;margin:14px 0;flex-wrap:wrap;padding:12px 18px}
+#privacy p{margin:0 auto 0 0;flex:1 1 320px;line-height:1.5}
+#privacy button:hover{background:var(--ink);color:white}
+@media(max-width:620px){#privacy p{flex-basis:100%}#privacy button{flex:1}}

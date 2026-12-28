@@ -1,4 +1,4 @@
-<section class="bodymap"><h2>Where do you feel it?</h2><p>Tap a point to explore sensations that can accompany anxiety. Each can have other causes. New or severe chest pain, fainting or severe breathlessness needs emergency care. Call <a href="tel:112">112</a>.</p>
+<section class="bodymap" id="body"><h2>Where do you feel it?</h2><p>Tap a point to explore sensations that can accompany anxiety. Each can have other causes. New or severe chest pain, fainting or severe breathlessness needs emergency care. Call <a href="tel:112">112</a>.</p>
 <div class="map"><div class="person"><svg viewBox="0 0 180 310" aria-hidden="true"><circle cx="90" cy="123" r="86" fill="#f4ce98"/><path fill="#28665e" d="M78 65Q48 48 63 20Q90 -7 117 20Q132 48 102 65L104 76Q139 80 144 95L164 195Q158 211 146 200L124 120L127 183L122 296Q112 308 102 296L90 192L78 296Q68 308 58 296L53 183L56 120L34 200Q22 211 16 195L36 95Q41 80 76 76Z"/></svg></div>
 <div class="maptext">
 <details open><summary>Head</summary><p>Thoughts may feel busy or hard to hold on to. Some people describe going blank when asked a question.</p></details>

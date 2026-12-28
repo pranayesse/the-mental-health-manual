@@ -1,0 +1,14 @@
+<section class="paths" id="conversations">
+<label>Talking about mental health</label>
+<h2>How do I start the conversation?</h2>
+<div class="paths-grid">
+<div><h3>With a parent</h3><p>“I know you’re worried about what people will say. Could we keep this between us for now? I’d like help making an appointment.”</p><a href="help.html#family">Talking to family →</a></div>
+<div><h3>With a friend</h3><p>“I’ve missed seeing you at cricket. Would you like some company this evening? We can go for a walk or just sit together.”</p><a href="depression.html#words">Finding words for low mood →</a></div>
+<div><h3>With a doctor</h3><p>“I’ve noticed changes in my sleep, energy and focus. I wrote down when they started. Could we talk through them together?”</p><a href="physical-health.html#begin">Preparing for a visit →</a></div>
+</div></section>
+<section class="paths" id="questions">
+<label>Common questions</label><h2>Before you book a visit</h2>
+<details><summary>Can I get mental health support in India without paying for a private consultation?</summary><p>Try <a href="help.html">Tele-MANAS and public clinics</a>. The directory includes a phone script and questions about local fees, opening hours and language options.</p></details>
+<details><summary>What if I don’t know whether it’s anxiety or a physical problem?</summary><p>Start with what you’ve noticed. The <a href="anxiety.html#body">anxiety body map</a> and <a href="physical-health.html">guide to physical health and mood</a> can help you describe changes to a doctor. They cannot establish the cause.</p></details>
+<details><summary>Do I need a screening score before I ask for help?</summary><p>No. The <a href="checks.html">GAD-7 and PHQ-2 self-checks</a> are optional. You can describe what’s changed in your routine, even if you haven’t taken a questionnaire.</p></details>
+</section>
