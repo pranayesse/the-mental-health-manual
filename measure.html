@@ -8,11 +8,11 @@
  if(localStorage.getItem('mental-health-manual:analytics-v1')!=='yes')return;
  const site='https://pranayesse.github.io/the-mental-health-manual/';
  document.title=group==='home'?'Home':'Reading';
- window.dataLayer=[];
- function gtag(){dataLayer.push(arguments)}
+ window.dataLayer=window.dataLayer||[];
+ window.gtag=function(){window.dataLayer.push(arguments)};
  gtag('consent','default',{analytics_storage:'granted',ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'});
  gtag('js',new Date());
- gtag('config',id,{
+ gtag('config',id,{send_page_view:true,
   allow_google_signals:false,allow_ad_personalization_signals:false,
   cookie_prefix:'mhmanual',cookie_path:'/the-mental-health-manual/',cookie_domain:'none',
   page_title:document.title,page_location:site+(group==='home'?'':'reading'),page_referrer:''
