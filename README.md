@@ -19,7 +19,13 @@ An illustrated guide to mental health for readers in India. Explore everyday exp
 
 ## What’s inside
 
-The 15 guides cover anxiety, depression, panic attacks, grief, anger, ADHD, autism, dyslexia, OCD, trauma, bipolar disorder, psychosis, physical health, abuse and alcohol dependence. A separate urgent support page is accessible from every footer.
+The 30 guides cover anxiety, depression, panic attacks, grief, anger, ADHD, autism, dyslexia, OCD, trauma, bipolar disorder, psychosis, physical health, abuse and alcohol dependence.
+
+The second set of guides covers insomnia, social anxiety, workplace burnout, loneliness, eating disorders, postnatal depression, exam stress, body dysmorphia, self-esteem, stress, agoraphobia, self-compassion, nicotine withdrawal, dementia and specific phobias.
+
+## Support directory
+
+[Get Help](https://pranayesse.github.io/the-mental-health-manual/help.html) groups Indian resources by need. It includes telephone and WhatsApp counselling, services for students and older people, tobacco and substance use helplines, government teleconsultations, outpatient care, safety services and questions to ask before visiting a clinic. Check coverage, hours and fees directly with the provider. A separate urgent support page is accessible from every footer.
 
 Each guide pairs a fictional scene with expandable explanations, practical next steps, words a reader can borrow and linked sources. The white egret marks conversation prompts. A searchable library and topic filters work in the browser.
 
@@ -35,13 +41,13 @@ The manual has no sign-in, advertising or backend database. Guide searches and s
 
 - The dedicated GA4 web stream uses measurement ID `G-G87ZY927VS`. This public identifier is not a credential.
 - Readers can allow or decline analytics. The footer control reopens that choice. The site remembers analytics and sound preferences in local storage.
-- After opt-in, `privacy.js` loads a dedicated frame with no referrer. `measure.html` sends a page view on tag configuration labelled **Home** or **Reading**. The frame uses a generic location and receives no search text, guide name, answers or scores.
-- Self-checks, the help directory, self-harm, abuse, trauma, psychosis and alcohol pages are excluded. Enhanced measurement is disabled on the stream. Keep it disabled.
+- After opt-in, `privacy.js` loads a dedicated frame with no referrer. `measure.html` requests one custom `manual_visit` event per eligible page load with a section of **Home** or **Reading**. The frame uses a generic location and receives no search text, guide name, answers or scores.
+- Self-checks, the help directory, self-harm, abuse, trauma, psychosis, alcohol, eating disorders, postnatal depression, exam stress, body dysmorphia, nicotine withdrawal and dementia pages are excluded. Enhanced measurement is disabled on the stream. Keep it disabled.
 - Counts reflect consenting visits on eligible pages. They cannot measure interest in individual conditions. For testing, compare GA4 Realtime with browser requests after opting in. Check again after declining.
 
 ## Accessibility and sound
 
-The guides render as static HTML. Native disclosures work without JavaScript. Keyboard focus, reduced motion, responsive layouts and screen-reader labels support different ways of reading. Ambient sound uses the Web Audio API and starts where playback is permitted. Use the header control to mute it across visits.
+The guides render as static HTML. Native disclosures work without JavaScript. Keyboard focus, reduced motion, responsive layouts and screen-reader labels support different ways of reading. Ambient sound is off by default. Turn it on with the header control. The browser remembers an explicit choice and may require a tap to resume playback.
 
 ## Local development
 
@@ -62,6 +68,7 @@ Open [localhost:8000](http://localhost:8000/). The measurement frame only loads 
 | `build.py` | HTML templates, guide rendering, SEO metadata and sitemap |
 | `guides.txt`, `sources.txt` | Guide records and reference URLs |
 | `sections.txt`, `map.txt` | Homepage reading sections and anxiety body map |
+| `resources.txt` | Support directory and provider links |
 | `app.js`, `style.css` | Search, scoring, sound, navigation and layout |
 | `privacy.js`, `measure.html` | Consent and optional analytics |
 | `verify.py` | Static page, asset, link and metadata checks |

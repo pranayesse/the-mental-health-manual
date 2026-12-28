@@ -132,3 +132,10 @@ article h2{font-size:32px}h1{font-size:44px}
 #privacy p{margin:0 auto 0 0;flex:1 1 320px;line-height:1.5}
 #privacy button:hover{background:var(--ink);color:white}
 @media(max-width:620px){#privacy p{flex-basis:100%}#privacy button{flex:1}}
+.directory>div{border-top:1px solid var(--line);padding:26px 0;font:16px/1.7 Arial,sans-serif}
+.directory h3{font-size:29px}
+.directory p{margin:12px 0;font:19px/1.6 Georgia,serif}
+.directory .fine{font:16px/1.55 Arial,sans-serif;margin:20px 0 32px;color:var(--muted)}
+.directory a{display:inline-block;padding:7px 0}
+.directory p a{display:inline;padding:0}
+.directory h2{margin-top:34px}

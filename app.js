@@ -36,8 +36,8 @@ for(const form of document.forms){
 const button=byId('sound');
 const AudioEngine=window.AudioContext||window.webkitAudioContext;
 if(AudioEngine){
- const key='mental-health-manual:muted';
- let ctx, muted=false;
+ const key='mental-health-manual:muted-v2';
+ let ctx, muted=true;
  button.hidden=false;
  function updateSound(){
   const playing=ctx?.state==='running';
@@ -73,7 +73,7 @@ if(AudioEngine){
   }catch{stopSound()}
  }
  function restoreSound(){
-  try{muted=localStorage.getItem(key)==='yes'}catch{}
+  try{muted=localStorage.getItem(key)!=='no'}catch{}
   if(muted||document.hidden)stopSound();
   else playSound();
  }

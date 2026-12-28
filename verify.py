@@ -22,7 +22,7 @@ base = 'https://pranayesse.github.io/the-mental-health-manual/'
 pages = {p.name: Page(p) for p in Path('.').glob('*.html') if p.name != 'measure.html'}
 locations = [el.text for el in ElementTree.parse('sitemap.xml').findall('.//{*}loc')]
 assert len(locations) == len(set(locations)) == len(pages)
-protected = {'checks','help','abuse','self-harm','trauma','alcohol','psychosis'}
+protected = {'checks','help','abuse','self-harm','trauma','alcohol','psychosis','eating-disorders','postnatal-depression','exam-stress','body-dysmorphia','nicotine-withdrawal','dementia'}
 titles, descriptions = set(), set()
 for file, page in pages.items():
     url = base if file == 'index.html' else base + file
@@ -36,6 +36,10 @@ for file, page in pages.items():
     descriptions.add(desc)
     graph = json.loads(text.split('application/ld+json">')[1].split('</script>')[0])['@graph']
     assert graph[1]['url'] == url
+    if file == 'index.html':
+        items = graph[1]['mainEntity']['itemListElement']
+        assert len(set(item['url'] for item in items)) == 30
+        assert all(item['url'] in locations for item in items)
     if graph[1]['@type'] == 'Article':
         assert graph[2]['itemListElement'][-1]['item'] == url
     if file[:-5] in protected:
