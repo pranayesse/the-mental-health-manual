@@ -25,13 +25,13 @@ The second set of guides covers insomnia, social anxiety, workplace burnout, lon
 
 ## Free resources
 
-[Open Resources](https://pranayesse.github.io/the-mental-health-manual/resources.html) to follow a one-minute breathing exercise, work through five senses, draft a message, print a first-visit checklist or find free comics, recordings and workbooks. Tap an island to move the egret, tap the water to attract fish, or select a title to open an activity. Surprise me opens one at random. Use the arrows to switch activities or Escape to return to the gallery. The bookshelf filters by reading, listening or practice. The page is excluded from Analytics. Copying a message places it on the device clipboard. The site sends nothing on the reader’s behalf.
+[Open Resources](https://pranayesse.github.io/the-mental-health-manual/resources.html) to follow a one-minute breathing exercise, work through five senses, draft a message, print a first-visit checklist or find free comics, recordings and workbooks. Choose an illustrated tile or use Pick for me to open a single activity. Use the arrows to switch activities or Escape to return to the gallery. The bookshelf filters by reading, listening or practice. The page is excluded from Analytics. Copying a message places it on the device clipboard. The site sends nothing on the reader’s behalf.
 
 ## Support directory
 
 [Get Help](https://pranayesse.github.io/the-mental-health-manual/help.html) groups Indian resources by need. It includes telephone and WhatsApp counselling, services for students and older people, tobacco and substance use helplines, government teleconsultations, outpatient care, safety services and questions to ask before visiting a clinic. Check coverage, hours and fees directly with the provider. A separate urgent support page is accessible from every footer.
 
-Each guide pairs a fictional scene with expandable explanations, practical next steps, words a reader can borrow and linked sources. The white egret marks conversation prompts. Explore six illustrated islands at a time. Tap the artwork to fly between islands and choose a title to read. Swipe to change maps, use the arrow buttons, or choose Show all. Search and category filters work across the full library.
+Each guide pairs a fictional scene with expandable explanations, practical next steps, words a reader can borrow and linked sources. The white egret marks conversation prompts. Swipe through six illustrated guides at a time, use the arrow buttons, or choose Show all. Search and category filters work across the full library.
 
 ## Editorial scope and safety
 
