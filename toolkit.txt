@@ -1,13 +1,14 @@
 <div class="toolkit" id="studio">
 <section id="shelf">
-<div class="welcome"><div><label><i></i> The resource collection</label><h1>What would help <em>right now?</em></h1></div>
-<button hidden id="surprise"><span aria-hidden="true"><svg width="16" height="16" viewBox="0 0 20 20" stroke="currentColor" stroke-width="2"><path d="M10 0v20M0 10h20M3 3l14 14M3 17 17 3"/></svg></span> Pick for me</button></div>
-<div class="mosaic">
-<a href="#breathing"><img src="10.webp" alt=""><span class="tile-arrow" aria-hidden="true"><svg width="19" height="19" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M4 16 16 4M5 4h11v11"/></svg></span><div><small>01 &nbsp; · &nbsp; 60 seconds</small><h2>Take a breath</h2><span>Follow the rise and fall of the sun.</span></div></a>
-<a href="#grounding"><img src="egret.webp" alt=""><span class="tile-arrow" aria-hidden="true"><svg width="19" height="19" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M4 16 16 4M5 4h11v11"/></svg></span><div><small>02 &nbsp; · &nbsp; Grounding</small><h2>Five senses</h2></div></a>
-<a href="#message"><img src="30.webp" alt=""><span class="tile-arrow" aria-hidden="true"><svg width="19" height="19" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M4 16 16 4M5 4h11v11"/></svg></span><div><small>03 &nbsp; · &nbsp; Write</small><h2>Find the words</h2></div></a>
-<a href="#visit"><img src="13.webp" alt=""><span class="tile-arrow" aria-hidden="true"><svg width="19" height="19" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M4 16 16 4M5 4h11v11"/></svg></span><div><small>04 &nbsp; · &nbsp; Checklist</small><h2>Plan a visit</h2></div></a>
-<a href="#library"><img src="22.webp" alt=""><span class="tile-arrow" aria-hidden="true"><svg width="19" height="19" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M4 16 16 4M5 4h11v11"/></svg></span><div><small>05 &nbsp; · &nbsp; Bookshelf</small><h2>Read &amp; listen</h2></div></a>
+<div class="welcome"><div><label><i></i> The resource islands</label><h1>Where shall we <em>go?</em></h1></div>
+<p>Tap an island to fly there. <br>Choose its name to open the activity.</p></div>
+<div class="mosaic world">
+<a href="#breathing" class="isle"><img src="r0.webp" alt=""><h2>Take a breath</h2></a>
+<a href="#grounding" class="isle"><img src="r1.webp" alt=""><h2>Five senses</h2></a>
+<a href="#message" class="isle"><img src="r2.webp" alt=""><h2>Find the words</h2></a>
+<a href="#visit" class="isle"><img src="r3.webp" alt=""><h2>Plan a visit</h2></a>
+<a href="#library" class="isle"><img src="r4.webp" alt=""><h2>Read &amp; listen</h2></a>
+<button hidden id="surprise" class="isle"><img src="r5.webp" alt=""><span>Surprise me</span></button>
 </div>
 <p class="shelf-note">Your choices stay on this device. <a href="help.html">Find support in India →</a></p>
 </section>
@@ -62,4 +63,4 @@
 <a href="https://ntf.education.gov.in/student-support-resources/"><img src="5.webp" loading="lazy" alt=""><div><label>India · Student support</label><h3>Help during exam season ↗︎</h3><p>Find student helplines and hours in the National Task Force’s support directory.</p></div></a>
 </div></section>
 </div>
-<script defer src="tools.js?v=6"></script>
+<script defer src="tools.js?v=7"></script>
