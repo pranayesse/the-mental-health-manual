@@ -99,4 +99,41 @@
   $('personTo').selectedIndex=$('askFor').selectedIndex=0;draft();
   $('clearVisit').click();
  });
+ const tiles=[...document.querySelectorAll('.mosaic a')];
+ const panels=tiles.map(a=>document.querySelector(a.hash));
+ let active=-1;
+ function showPanel(){
+  const idx=tiles.findIndex(a=>a.hash===location.hash);
+  const last=active;
+  active=idx;
+  if(idx!==0)pause();
+  $('shelf').hidden=idx!==-1;
+  $('toolnav').hidden=idx===-1;
+  document.querySelector('.kit-pair').hidden=idx!==0&&idx!==1;
+  panels.forEach((node,i)=>node.hidden=i!==idx);
+  if(idx!==-1){
+   $('position').textContent=(idx+1)+' / '+tiles.length;
+   $('prevTool').href=tiles[(idx+tiles.length-1)%tiles.length].hash;
+   $('nextTool').href=tiles[(idx+1)%tiles.length].hash;
+   const heading=panels[idx].querySelector('h2');
+   heading.tabIndex=-1;
+   heading.focus({preventScroll:true});
+  }else if(last!==-1)tiles[last].focus({preventScroll:true});
+  if(idx!==-1||last!==-1)window.scrollTo(0,0);
+ }
+ $('surprise').hidden=false;
+ $('surprise').onclick=()=>{location.hash=tiles[Math.floor(Math.random()*tiles.length)].hash};
+ addEventListener('hashchange',showPanel);
+ addEventListener('keydown',event=>{
+  if(active!==-1&&event.key==='Escape'&&!event.defaultPrevented&&event.target.tagName!=='SELECT')location.hash='shelf';
+ });
+ const types=['Read','Listen','Read Listen Practise','Practise','Practise','Read'];
+ $('booktypes').hidden=false;
+ $('booktypes').onclick=event=>{
+  const btn=event.target.closest('button');
+  if(!btn)return;
+  for(const b of $('booktypes').children)b.setAttribute('aria-pressed',b===btn);
+  document.querySelectorAll('.books a').forEach((a,i)=>a.hidden=btn.textContent!=='All'&&!types[i].includes(btn.textContent));
+ };
+ showPanel();
 })();

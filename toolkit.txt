@@ -1,9 +1,17 @@
-<div class="toolkit">
-<section class="kit-head"><div><label><i></i> Resources · Free to use</label><h1>A little help<br>for <em>right now.</em></h1>
-<p>Take a quiet minute, find the words to ask for help, or get ready for an appointment.</p></div>
-<img src="egret.webp" alt="A white egret resting among mangrove roots" width="304" height="304"></section>
-<div class="kit-links"><a href="#breathing">01 &nbsp; Breathe</a><a href="#grounding">02 &nbsp; Ground yourself</a><a href="#message">03 &nbsp; Ask for help</a><a href="#visit">04 &nbsp; Plan a visit</a><a href="#library">05 &nbsp; Read &amp; listen</a></div>
-<small>These tools run on your device without analytics. For immediate support, <a href="help.html">find help in India</a>.</small>
+<div class="toolkit" id="studio">
+<section id="shelf">
+<div class="welcome"><div><label><i></i> The resource collection</label><h1>What would help <em>right now?</em></h1></div>
+<button hidden id="surprise"><span aria-hidden="true"><svg width="16" height="16" viewBox="0 0 20 20" stroke="currentColor" stroke-width="2"><path d="M10 0v20M0 10h20M3 3l14 14M3 17 17 3"/></svg></span> Pick for me</button></div>
+<div class="mosaic">
+<a href="#breathing"><img src="10.webp" alt=""><span class="tile-arrow" aria-hidden="true"><svg width="19" height="19" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M4 16 16 4M5 4h11v11"/></svg></span><div><small>01 &nbsp; · &nbsp; 60 seconds</small><h2>Take a breath</h2><span>Follow the rise and fall of the sun.</span></div></a>
+<a href="#grounding"><img src="egret.webp" alt=""><span class="tile-arrow" aria-hidden="true"><svg width="19" height="19" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M4 16 16 4M5 4h11v11"/></svg></span><div><small>02 &nbsp; · &nbsp; Grounding</small><h2>Five senses</h2></div></a>
+<a href="#message"><img src="30.webp" alt=""><span class="tile-arrow" aria-hidden="true"><svg width="19" height="19" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M4 16 16 4M5 4h11v11"/></svg></span><div><small>03 &nbsp; · &nbsp; Write</small><h2>Find the words</h2></div></a>
+<a href="#visit"><img src="13.webp" alt=""><span class="tile-arrow" aria-hidden="true"><svg width="19" height="19" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M4 16 16 4M5 4h11v11"/></svg></span><div><small>04 &nbsp; · &nbsp; Checklist</small><h2>Plan a visit</h2></div></a>
+<a href="#library"><img src="22.webp" alt=""><span class="tile-arrow" aria-hidden="true"><svg width="19" height="19" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M4 16 16 4M5 4h11v11"/></svg></span><div><small>05 &nbsp; · &nbsp; Bookshelf</small><h2>Read &amp; listen</h2></div></a>
+</div>
+<p class="shelf-note">Your choices stay on this device. <a href="help.html">Find support in India →</a></p>
+</section>
+<div id="toolnav" hidden><a href="#shelf">← All resources</a><span id="position"></span><a id="prevTool" aria-label="Previous resource" href="#library">←</a><a id="nextTool" aria-label="Next resource" href="#grounding">→</a></div>
 <section class="kit-pair">
 <div id="breathing" class="tool">
 <label>01 / One minute</label><h2>Follow the light</h2>
@@ -44,6 +52,7 @@
 </section>
 <section id="library"><label>05 / The bookshelf</label><h2>Read, listen or practise</h2>
 <p>These free resources open on the publisher’s site. Some include large downloads.</p>
+<div id="booktypes" hidden><button aria-pressed="true">All</button><button aria-pressed="false">Read</button><button aria-pressed="false">Listen</button><button aria-pressed="false">Practise</button></div>
 <div class="books">
 <a href="https://www.unicef.org/india/reports/self-esteem-and-life-skills-comic-books"><img src="22.webp" loading="lazy" alt=""><div><label>Hindi · Comics</label><h3>Self-esteem in stories ↗︎</h3><p>Six UNICEF India comics for teenagers, parents and teachers. Choose one PDF at a time to save data.</p></div></a>
 <a href="https://www.nhs.uk/mental-health/self-help/guides-tools-and-activities/mental-wellbeing-audio-guides/"><img src="25.webp" loading="lazy" alt=""><div><label>English · Audio</label><h3>Listen on a difficult day ↗︎</h3><p>Pick an NHS audio guide on low mood, anxiety or relaxation. Headphones can help if you share a room.</p></div></a>
@@ -53,4 +62,4 @@
 <a href="https://ntf.education.gov.in/student-support-resources/"><img src="5.webp" loading="lazy" alt=""><div><label>India · Student support</label><h3>Help during exam season ↗︎</h3><p>Find student helplines and hours in the National Task Force’s support directory.</p></div></a>
 </div></section>
 </div>
-<script defer src="tools.js"></script>
+<script defer src="tools.js?v=6"></script>

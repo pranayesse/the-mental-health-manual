@@ -206,3 +206,92 @@ header nav{gap:clamp(10px,1.8vw,30px)}
  #visit{padding:0;background:white}
  #prepare label{padding:12px 0}
 }
+
+/* Resource gallery */
+.welcome,#toolnav,#browse,#booktypes{display:flex;align-items:center;gap:12px}
+.welcome{justify-content:space-between;margin:46px 0 30px}
+.welcome h1{font-size:clamp(42px,4.9vw,74px);margin:12px 0 0;letter-spacing:-.055em}
+#surprise,#booktypes button,#browse button,#toolnav a:not(:first-child){border:1px solid #82938b;border-radius:28px;font:15px Arial;padding:12px 18px;white-space:nowrap}
+#surprise span{color:var(--accent);font-size:21px;vertical-align:middle;display:inline-block;transition:transform .55s}
+#surprise:hover span{transform:rotate(150deg)}
+.mosaic{display:grid;grid-template-columns:1.25fr 1fr 1fr;grid-template-rows:repeat(2,clamp(190px,17vw,255px));gap:16px}
+.mosaic a{display:flex;align-items:flex-end;position:relative;overflow:hidden;isolation:isolate;text-decoration:none;border-radius:14px;background:var(--ink);color:#fffaf1;padding:clamp(18px,2vw,32px)}
+.mosaic a:first-child{grid-row:span 2}
+.mosaic img,.mosaic a:before{position:absolute;inset:0;width:100%;height:100%;z-index:-2;transition:transform .65s}
+.mosaic a:before{content:'';background:linear-gradient(transparent 20%,rgba(7,30,28,.26) 43%,rgba(6,25,26,.95));z-index:-1}
+.mosaic a:first-child:before{background:linear-gradient(transparent 25%,rgba(67,27,11,.25) 46%,#301a11f5)}
+.mosaic h2{font-size:clamp(30px,2.55vw,40px);margin:7px 0 0;text-wrap:initial}
+.mosaic a:first-child h2{font-size:clamp(44px,4.6vw,64px);margin-bottom:10px}
+.mosaic small{color:inherit;text-transform:uppercase;letter-spacing:1.5px;font:600 11px Arial;text-shadow:0 1px 5px #000}
+.tile-arrow{display:grid;place-items:center;width:36px;height:36px;background:var(--paper);color:var(--ink);border-radius:50%;font:21px Georgia;position:absolute;top:18px;right:18px;transition:transform .3s}
+.mosaic a:is(:focus-visible,:hover) img{transform:scale(1.09)}
+.mosaic a:is(:focus-visible,:hover) .tile-arrow{transform:rotate(45deg)}
+#shelf .shelf-note{font:15px/1.6 Arial;margin:21px 0;color:var(--muted)}
+#toolnav{padding:22px 0}
+#toolnav a:first-child{margin-right:auto;text-underline-offset:6px}
+#toolnav a:not(:first-child),#browse button:not(#viewAll){display:grid;place-items:center;width:44px;height:44px;text-decoration:none;padding:0;font-size:21px}
+#toolnav span,#browse span{font-size:14px;font-variant-numeric:tabular-nums}
+#toolnav:not([hidden])~:is(.letter,#visit,#library,.kit-pair){margin-top:0;animation:enter .28s ease-out}
+@keyframes enter{from{opacity:0;transform:translateY(8px)}}
+#toolnav:not([hidden])~.kit-pair{display:block;max-width:720px;margin-inline:auto}
+#studio h2[tabindex]:focus{outline:none}
+#studio .books{grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+#studio .books a{display:block;border:0;padding:0 0 24px}
+#studio .books img{width:100%;height:auto;aspect-ratio:1.85;border-radius:9px;margin-bottom:16px}
+#studio .books a:hover img{filter:saturate(1.4)}
+#booktypes{margin:16px 0 24px;flex-wrap:wrap;gap:7px}
+#booktypes button[aria-pressed=true],#browse button:hover,#toolnav a:not(:first-child):hover{background:var(--ink);color:white}
+#browse{justify-content:flex-end;margin:12px 0}
+#guides .gallery{gap:18px;margin-top:14px}
+#guides .gallery .card{position:relative;display:flex;align-items:flex-end;isolation:isolate;overflow:hidden;min-height:clamp(190px,17vw,260px);padding:22px;border-radius:12px;background:var(--ink);color:white}
+#guides .gallery .card img,#guides .gallery .card:before{position:absolute;inset:0;width:100%;height:100%;z-index:-2;transition:transform .5s}
+#guides .gallery .card:before{content:'';z-index:-1;background:linear-gradient(transparent 16%,#0b22206b 40%,#041615f7)}
+#guides .gallery .card div{width:100%}
+#guides .gallery .card:is(:focus-visible,:hover) img{transform:scale(1.07)}
+#guides .gallery label,#guides .gallery p{color:white}
+#guides .gallery p{font-size:14px;margin-bottom:0}
+#guides .gallery h3{font-size:clamp(25px,2vw,34px)}
+@media(max-width:850px){
+ .mosaic{grid-template-columns:1fr 1fr;grid-template-rows:repeat(3,200px);gap:12px}
+ .mosaic a:first-child{grid-row:auto;grid-column:span 2}
+ .mosaic a:first-child img{object-position:center 37%}
+ .mosaic a:first-child:before{background:linear-gradient(transparent,#2c160bee)}
+ #studio .books{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .welcome{flex-wrap:wrap;margin:28px 0 18px}
+ .welcome h1{font-size:40px}
+ #guides .gallery{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:560px){
+ .welcome{margin:25px 0 18px;position:relative}
+ .welcome h1{font-size:clamp(34px,9.6vw,48px);margin-top:19px;max-width:14ch;text-wrap:initial}
+ #surprise{position:absolute;right:0;top:-13px;padding:6px 11px;font-size:13px}
+ .welcome label{font-size:10px;letter-spacing:1.1px}
+ .mosaic{grid-template-rows:clamp(145px,39vw,185px) repeat(2,clamp(136px,36vw,176px));gap:10px}
+ .mosaic a{padding:13px;border-radius:10px}
+ .mosaic h2{font-size:clamp(22px,5.9vw,30px);line-height:1}
+ .mosaic a:first-child h2{font-size:32px;margin:6px 0 0}
+ .mosaic a:first-child div span{display:none}
+ .mosaic small{font-size:9px;letter-spacing:1px}
+ .tile-arrow{width:28px;height:28px;top:10px;right:10px;font-size:17px}
+ #toolnav,#booktypes{gap:5px}
+ #booktypes button{font-size:14px;padding:8px 10px}
+ #studio .books{gap:14px}
+ #studio .books img{aspect-ratio:1.15}
+ #studio .books h3{font-size:22px}
+ #studio .books p{font-size:14px}
+ #studio .books label{font-size:9px;letter-spacing:.8px}
+ #guides .gallery{gap:10px}
+ #guides .gallery .card{min-height:clamp(140px,40vw,195px);padding:12px}
+ #guides .gallery h3{font-size:clamp(20px,5.5vw,26px);overflow-wrap:anywhere}
+ #guides .gallery h3 span,#guides .gallery p{display:none}
+ #guides .gallery label{font-size:9px;letter-spacing:.8px}
+ #browse{justify-content:space-between;gap:6px}
+}
+@media(max-width:360px){.welcome label{font-size:9px;letter-spacing:.3px}#surprise{font-size:12px;padding:4px 8px}}
+@media(prefers-reduced-motion:reduce){#studio *,#guides .gallery *{animation:none!important;transform:none!important}}
+@media print{#toolnav,#shelf{display:none!important}}
+#surprise svg{display:block}
+#shelf .shelf-note a{display:inline-block}
+@media(prefers-reduced-motion:no-preference){
+ #guides .gallery .card{animation:enter .32s ease-out}
+}

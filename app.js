@@ -4,20 +4,50 @@ addEventListener('scroll',progress,{passive:true});
 if(byId('filters')){
  const input=byId('search'), filters=byId('filters');
  filters.hidden=input.hidden=false;
+ const shelf=byId('browse'),grid=document.querySelector('#guides .grid');
+ const [back,range,next,all]=shelf.children;
+ const cards=[...grid.children];
+ let pages=1,page=0,expanded=false;
+ const size=6;
  function filter(){
-  let count=0,category=filters.querySelector('[aria-pressed=true]').textContent;
-  for(const a of document.querySelectorAll('.card')){
-   a.hidden=(category!='All'&&category!=a.dataset.category)||!input.value.toLowerCase().trim().split(/\s+/).every(q=>(a.textContent.toLowerCase()+' '+a.dataset.search).includes(q));
-   if(!a.hidden) count++;
-  }
+  const category=filters.querySelector('[aria-pressed=true]').textContent;
+  const words=input.value.toLowerCase().trim().split(/\s+/);
+  const matches=cards.filter(a=>(category==='All'||category===a.dataset.category)&&words.every(q=>(a.textContent.toLowerCase()+' '+a.dataset.search).includes(q)));
+  const count=matches.length;
+  pages=Math.ceil(count/size);
+  if(page>=pages)page=0;
+  const start=expanded?0:page*size,end=expanded?count:Math.min(start+size,count);
+  const visible=new Set(matches.slice(start,end));
+  cards.forEach(a=>a.hidden=!visible.has(a));
   byId('empty').hidden=count>0;
+  shelf.hidden=count<=size;
+  back.hidden=next.hidden=expanded;
+  range.textContent=(start+1)+'–'+end+' of '+count;
+  all.textContent=expanded?'Show six':'Show all';
+  grid.classList.toggle('gallery',!expanded);
  }
+ function move(delta){
+  page+=delta;
+  if(page<0)page=pages-1;
+  filter();
+ }
+ back.onclick=()=>move(-1);
+ next.onclick=()=>move(1);
+ all.onclick=()=>{expanded=!expanded;page=0;filter()};
+ let origin;
+ grid.addEventListener('touchstart',e=>{origin=e.touches.length===1?e.touches[0]:null},{passive:true});
+ grid.addEventListener('touchend',e=>{
+  if(!origin||expanded||shelf.hidden)return;
+  const dx=e.changedTouches[0].clientX-origin.clientX,dy=e.changedTouches[0].clientY-origin.clientY;
+  if(Math.abs(dx)>65&&Math.abs(dx)>2*Math.abs(dy))move(dx<0?1:-1);
+  origin=null;
+ },{passive:true});
  filters.onclick=e=>{
   if(e.target.tagName!='BUTTON')return;
   for(const b of filters.children)b.setAttribute('aria-pressed',b===e.target);
-  filter();
+  page=0;filter();
  };
- input.oninput=filter;
+ input.oninput=()=>{page=0;filter()};
  addEventListener('pageshow',filter);
 }
 for(const form of document.forms){
